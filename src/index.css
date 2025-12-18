@@ -1,5 +1,20 @@
 @import 'tailwindcss';
 
+@theme {
+  --color-brand-primary: #55b76b;
+  --color-brand-accent: #8bd2a0;
+  --color-brand-neutral: #333333;
+  --color-brand-grass: #b1d000;
+  --color-brand-lemon: #f3ffb1;
+  --color-brand-emerald: #8bd2a0;
+  --color-brand-green-100: #c0f492;
+  --color-brand-green-200: #acef6a;
+  --color-brand-green-300: #94d75b;
+  --color-brand-green-400: #71be63;
+  --color-brand-green-500: #43ab5f;
+  --color-brand-green-600: #3c9b61;
+}
+
 body {
   font-family: 'Inter', sans-serif;
 }
